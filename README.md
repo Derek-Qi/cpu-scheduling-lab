@@ -52,6 +52,10 @@ The dispatch policies and metrics are described in [Operating Systems: Three Eas
 
 直接运行 `python scheduler.py` 看逐 tick 轨迹。用 `--workload examples/mixed-workload.json` 加载自己的任务清单，加上 `--json` 同时导出任务参数、两份轨迹和指标。DOS 上的 C 与汇编实验有独立的验证记录。
 
+## Development note
+
+This lab was developed with AI assistance.
+
 ## License
 
 [MIT](LICENSE) applies to this standalone lab. It contains no instructor archive, legacy kernel source, compiler, emulator, executable, or coursework build log.
